@@ -2,3 +2,4 @@ __pycache__/
 .pytest_cache/
 .venv/
 .DS_Store
+04-tokenizer-turkish-tax/data/
