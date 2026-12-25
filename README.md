@@ -7,6 +7,7 @@ self-contained: one question, a short script, and a README with the result.
 |--:|---------|----------|--------|
 | 01 | [Vowel harmony](01-vowel-harmony) | Can a letter-counting model discover vowel harmony? | n-gram models, phonology, eigenvectors |
 | 04 | [Tokenizer cost of Turkish](04-tokenizer-turkish-tax) | How many more tokens does Turkish need than English? | BPE tokenizer, local LLMs, context window |
+| 05 | [Speculative decoding](05-speculative-decoding) | How much of a language model's work can a letter-counting model do for it? | speculative decoding, KV cache, transformers |
 
 ## Setup
 
