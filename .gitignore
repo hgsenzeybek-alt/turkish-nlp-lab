@@ -4,3 +4,4 @@ __pycache__/
 .DS_Store
 04-tokenizer-turkish-tax/data/
 05-speculative-decoding/data
+06-sampling-methods/data/
