@@ -6,3 +6,4 @@ __pycache__/
 05-speculative-decoding/data
 06-sampling-methods/data/
 07-kv-cache-eviction/data
+08-json-grammar-decoding/data
