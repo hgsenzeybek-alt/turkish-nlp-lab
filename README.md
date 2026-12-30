@@ -12,6 +12,7 @@ self-contained: one question, a short script, and a README with the result.
 | 07 | [KV cache eviction](07-kv-cache-eviction) | How much of its KV cache can a small language model throw away? | KV cache, attention, position encodings, local LLMs |
 | 08 | [JSON grammar decoding](08-json-grammar-decoding) | Does forcing a language model to write valid JSON make its answers right? | constrained decoding, grammars, morphology, local LLMs |
 | 09 | [LoRA adapters](09-lora-adapters) | How small can an adapter be that teaches a language model a new spelling? | LoRA, fine-tuning, Turkish spelling, local LLMs |
+| 10 | [Distillation](10-distillation) | Does a small language model learn more from a larger one than from the text itself? | distillation, model compression, local LLMs |
 
 ## Setup
 
