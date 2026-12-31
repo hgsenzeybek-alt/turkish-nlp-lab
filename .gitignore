@@ -9,3 +9,4 @@ __pycache__/
 08-json-grammar-decoding/data
 09-lora-adapters/data
 10-distillation/data
+11-rag-chunk-size/data
