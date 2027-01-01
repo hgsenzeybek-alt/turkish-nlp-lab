@@ -10,3 +10,4 @@ __pycache__/
 09-lora-adapters/data
 10-distillation/data
 11-rag-chunk-size/data
+12-pruning-vs-quantization/data
