@@ -15,6 +15,7 @@ self-contained: one question, a short script, and a README with the result.
 | 10 | [Distillation](10-distillation) | Does a small language model learn more from a larger one than from the text itself? | distillation, model compression, local LLMs |
 | 11 | [RAG chunk size](11-rag-chunk-size) | How large should the pieces be when a program looks up Turkish text for a local LLM? | RAG, BM25, chunking, local LLMs |
 | 12 | [Pruning or quantization](12-pruning-vs-quantization) | Is it better to round the weights of a language model or to remove some of them? | quantization, pruning, model compression, local LLMs |
+| 13 | [Mixture of experts](13-mixture-of-experts) | Can a language model be large on disk but small at work? | mixture of experts, routing, transformers, local LLMs |
 
 ## Setup
 
